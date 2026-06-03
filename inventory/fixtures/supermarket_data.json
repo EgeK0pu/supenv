@@ -1,0 +1,238 @@
+[
+  {
+    "model": "inventory.category",
+    "pk": 1,
+    "fields": {
+      "name": "Manav",
+      "description": "Taze meyve ve sebzeler"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 2,
+    "fields": {
+      "name": "Şarküteri & Süt",
+      "description": "Süt, peynir ve kahvaltılıklar"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 3,
+    "fields": {
+      "name": "Temizlik",
+      "description": "Ev ve kişisel temizlik ürünleri"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 4,
+    "fields": {
+      "name": "Fırın",
+      "description": "Taze unlu mamuller"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 5,
+    "fields": {
+      "name": "Atıştırmalık",
+      "description": "Tatlı ve tuzlu atıştırmalıklar"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 6,
+    "fields": {
+      "name": "İçecek",
+      "description": "Su, gazlı ve gazsız içecekler"
+    }
+  },
+  {
+    "model": "inventory.category",
+    "pk": 7,
+    "fields": {
+      "name": "Temel Gıda",
+      "description": "Bakliyat, yağ ve temel mutfak ürünleri"
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 1,
+    "fields": {
+      "name": "Tam Yağlı Süt 1L",
+      "sku": "SUT-101",
+      "price": "32.50",
+      "stock": 45,
+      "critical_level": 15,
+      "category": 2
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 2,
+    "fields": {
+      "name": "Yerli Muz (kg)",
+      "sku": "MNV-202",
+      "price": "65.00",
+      "stock": 8,
+      "critical_level": 10,
+      "category": 1
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 3,
+    "fields": {
+      "name": "Çamaşır Deterjanı 5kg",
+      "sku": "TMZ-505",
+      "price": "180.00",
+      "stock": 4,
+      "critical_level": 8,
+      "category": 3
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 4,
+    "fields": {
+      "name": "Taze Kaşar Peyniri 600g",
+      "sku": "SRK-001",
+      "price": "145.00",
+      "stock": 22,
+      "critical_level": 10,
+      "category": 2
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 5,
+    "fields": {
+      "name": "Organik Yumurta 15'li",
+      "sku": "SRK-002",
+      "price": "75.00",
+      "stock": 50,
+      "critical_level": 20,
+      "category": 2
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 6,
+    "fields": {
+      "name": "Salkım Domates (kg)",
+      "sku": "MNV-003",
+      "price": "45.00",
+      "stock": 12,
+      "critical_level": 15,
+      "category": 1
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 7,
+    "fields": {
+      "name": "Somun Ekmek",
+      "sku": "FRN-001",
+      "price": "10.00",
+      "stock": 140,
+      "critical_level": 30,
+      "category": 4
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 8,
+    "fields": {
+      "name": "Susamlı Simit",
+      "sku": "FRN-002",
+      "price": "12.50",
+      "stock": 5,
+      "critical_level": 15,
+      "category": 4
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 9,
+    "fields": {
+      "name": "Patates Cipsi (Büyük Boy)",
+      "sku": "ATS-001",
+      "price": "35.00",
+      "stock": 60,
+      "critical_level": 20,
+      "category": 5
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 10,
+    "fields": {
+      "name": "Çikolatalı Gofret",
+      "sku": "ATS-002",
+      "price": "15.00",
+      "stock": 120,
+      "critical_level": 50,
+      "category": 5
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 11,
+    "fields": {
+      "name": "Doğal Kaynak Suyu 5L",
+      "sku": "ICE-001",
+      "price": "22.00",
+      "stock": 85,
+      "critical_level": 40,
+      "category": 6
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 12,
+    "fields": {
+      "name": "Maden Suyu 6'lı",
+      "sku": "ICE-002",
+      "price": "38.00",
+      "stock": 2,
+      "critical_level": 10,
+      "category": 6
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 13,
+    "fields": {
+      "name": "Osmancık Pirinç 2kg",
+      "sku": "TGD-001",
+      "price": "110.00",
+      "stock": 35,
+      "critical_level": 15,
+      "category": 7
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 14,
+    "fields": {
+      "name": "Ayçiçek Yağı 5L",
+      "sku": "TGD-002",
+      "price": "245.00",
+      "stock": 18,
+      "critical_level": 25,
+      "category": 7
+    }
+  },
+  {
+    "model": "inventory.product",
+    "pk": 15,
+    "fields": {
+      "name": "Tuvalet Kağıdı 32'li",
+      "sku": "TMZ-002",
+      "price": "210.00",
+      "stock": 42,
+      "critical_level": 20,
+      "category": 3
+    }
+  }
+]

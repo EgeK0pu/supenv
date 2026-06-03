@@ -1,0 +1,18 @@
+{% extends 'inventory/base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="alert alert-danger mt-5 text-center shadow-sm">
+            <h4>Are you sure ?</h4>
+            <p><strong>{{ product.name }}</strong> (SKU: {{ product.sku }}) You are about to permanently delete , This action cannot be undone.</p>
+            
+            <form method="POST" class="mt-4">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-danger">Yes, delete products.</button>
+                <a href="{% url 'product_list' %}" class="btn btn-secondary">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
